@@ -1,1 +1,62 @@
-Welcome to the bar-display wiki!
+# Bar Display
+
+Anzeigeprogramm für die Bildschirme an den Bars des Tarmac Festivals. Werbeclips laufen
+in einer Endlosschleife, dazwischen erscheinen der aktuelle Timetable und die
+Getränkepreise im Festival-Design.
+
+![Timetable-Anzeige](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-timetable.png)
+
+## Schnellstart
+
+1. Programm von der [Releases-Seite](https://github.com/Tarmac-Festival/bar-display/releases/latest)
+   herunterladen und starten — es geht sofort im Vollbild auf.
+2. **ESC** drücken. Das Einstellungsfenster öffnet sich.
+3. Unter *System* den Autostart einschalten, unter *Videos* die Clips einlesen,
+   unter *Timetable* und *Getränkepreise* den Rest pflegen.
+4. **Speichern.** Die Anzeige übernimmt alles sofort.
+
+Ausführlich: [[Installieren]] · [[Bedienung]]
+
+## Was das Programm kann
+
+- **Endlosschleife** aus Videos und Standbildern, startet sofort im Vollbild, immer stumm.
+- **Zeitsteuerung pro Beitrag** – „immer" oder beliebig viele Zeitfenster wie
+  *Fr + Sa, 20:00–02:00*. Fenster über Mitternacht funktionieren.
+- **Timetable** mit Datum, Uhrzeit, Act und optionalem Foto. Die Anzeige hebt den
+  laufenden Act hervor und zeigt darunter die nächsten. Vergangenes verschwindet von selbst.
+- **Getränkepreise** in Gruppen, mit Größe und Preis.
+- **Spezialshot** – ein hervorgehobenes Band über die volle Breite unter den
+  Preisspalten, mit eigener Überschrift, Preis und Beschreibungstext.
+- **Häufigkeit einstellbar** – z. B. Timetable nach je 3 Beiträgen, Preise nach je 5.
+- **Festival-Design** in Purpur, Neongrün und Signalorange, mit Josefin Sans.
+  Farben, Titel, Muster und Titelfläche sind einstellbar.
+- **Eigenes Logo**, mit dem L300-Logo als Standard.
+- **Übergänge**: weiche Überblendung, harter Schnitt, Logo-Blende, Blob-Wisch.
+- **Zweiter Monitor** – die Anzeige kann auf einem eigenen Bildschirm laufen, während
+  die Einstellungen auf dem Hauptbildschirm geöffnet bleiben.
+- **Jedes Bildschirmformat** – 16:9, 16:10, 4:3, Ultrawide und Hochformat.
+- **Robust im Dauerbetrieb** – defekte Dateien werden übersprungen, hängende Wiedergabe
+  wird erkannt, nicht abspielbare Videoformate lassen sich automatisch umwandeln.
+- **Anzeige drehbar** — 90, 180 oder 270 Grad, direkt im Programm. Für hochkant
+  montierte Bildschirme, ohne am Betriebssystem etwas einzustellen.
+- **Durchsage** — ein Balken über die ganze Breite, vom Handy in Sekunden
+  eingeblendet. Legt sich über alles, auch über laufende Videos, und blendet
+  sich auf Wunsch nach 5 bis 60 Minuten von allein wieder aus.
+- **Ruhezeit** — außerhalb der Öffnungszeiten bleibt der Bildschirm schwarz und
+  die Schleife steht still. Schont das Gerät und spart Strom.
+- **QR-Code** auf dem Timetable, der auf eure Festivalseite zeigt – abschaltbar,
+  ohne dass die Adresse verloren geht.
+
+## Wo geht es weiter
+
+| Seite | Inhalt |
+|---|---|
+| [[Installieren]] | Windows, Linux, macOS, erste Einrichtung |
+| [[Bedienung]] | Tasten, PIN, Notausgänge |
+| [[Die Anzeige]] | Timetable, Preise, Durchsage, Übergänge, Drehung |
+| [[Die Einstellungen]] | jeder Reiter im Detail |
+| [[Mehrere Bars ausstatten]] | einmal einrichten, überall ausrollen |
+| [[Raspberry Pi]] | Anzeige auf einem Pi 3B, Bedienung vom Handy |
+| [[Formate und Dateien]] | unterstützte Formate, wo die Daten liegen |
+| [[Wenn etwas klemmt]] | Fehlertabelle |
+| [[Für Entwickler|Fuer-Entwickler]] | bauen, testen, Releases |

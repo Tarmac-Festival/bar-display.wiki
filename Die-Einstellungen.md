@@ -1,0 +1,110 @@
+# Die Einstellungen
+
+Das Einstellungsfenster hat sechs Reiter. Am Handy (Raspberry Pi) sind es dieselben,
+nur untereinander statt nebeneinander — siehe [[Raspberry Pi]].
+
+### Durchsage
+
+![Einstellungen Durchsage](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-durchsage.png)
+
+Der erste Reiter, und am Handy gleich geöffnet — dafür kommt man meistens her.
+Text eintippen, **Jetzt anzeigen** — der Balken steht binnen einer Sekunde auf
+allen Bildschirmen, die an derselben Konfiguration hängen. **Ausblenden** nimmt
+ihn wieder weg. Beide Knöpfe speichern sofort, ohne den Speichern-Knopf oben.
+
+Optional blendet sich die Durchsage nach 5, 15, 30 oder 60 Minuten von allein
+aus — praktisch für „Letzte Runde", damit niemand daran denken muss.
+
+Im Browserbetrieb steht auf demselben Reiter eine **Vorschau**: so sehen
+Timetable und Preise gerade aus, ohne zum Bildschirm zu laufen. Videos werden
+darin weggelassen, damit die Vorschau den Pi nicht zusätzlich belastet.
+
+### Videos
+
+![Einstellungen Videos](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-videos.png)
+
+Hier steht die Schleife. Die Reihenfolge in der Liste ist die Reihenfolge auf dem
+Bildschirm, verschieben geht mit den Pfeilen links.
+
+- **+ Videos & Bilder hinzufügen** kopiert die Dateien in den Medien-Ordner des
+  Programms. Die Originale können danach weg.
+- Das **Häkchen** schaltet einen Beitrag vorübergehend ab, ohne ihn zu löschen.
+- **immer laufen lassen** / **nur zu bestimmten Zeiten**: Bei der zweiten Wahl erscheint
+  ein Zeitfenster mit Wochentagen und Uhrzeiten. Mehrere Fenster pro Beitrag sind möglich,
+  die Schnellwahl *Mo-Fr*, *Fr-So* und *alle* spart Klicks.
+- Bei Bildern erscheint zusätzlich ein Feld **Standzeit** in Sekunden. Bleibt es leer,
+  gilt die globale Vorgabe aus dem Reiter *Anzeige*.
+- Das Fähnchen rechts zeigt live an, ob der Beitrag gerade läuft, pausiert oder
+  deaktiviert ist – inklusive der Zeitfenster im Klartext.
+- **Clips prüfen & umwandeln** testet alle Videos und bietet an, nicht abspielbare
+  Formate nach MP4 umzurechnen.
+
+### Timetable
+
+![Einstellungen Timetable](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-timetable.png)
+
+Eine Zeile pro Act: Datum, Von, Bis, Name und ein optionaler Zusatz. Der gerade laufende
+Act ist in der Tabelle farbig hinterlegt, vergangene sind ausgegraut.
+
+- **Foto**: Klick auf *+ Foto* wählt ein Bild, Klick auf die Miniatur tauscht es,
+  das rote × entfernt es.
+- **Nach Zeit sortieren** bringt die Liste in die richtige Reihenfolge.
+- **Vergangene löschen** räumt nach dem Festival auf.
+- **Unbenutzte Fotos aufräumen** löscht Bilder, die keinem Act mehr zugeordnet sind.
+- **Timetable weitergeben / übernehmen**: siehe [[Mehrere Bars ausstatten]].
+
+Endet ein Act nach Mitternacht, einfach `23:00` bis `01:30` eintragen – das Programm
+erkennt den Tageswechsel selbst.
+
+### Getränkepreise
+
+![Einstellungen Preise](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-preise.png)
+
+Gruppen wie *Bier*, *Alkoholfrei* oder *Longdrinks*, darin je ein Getränk pro Zeile mit
+Name, Größe und Preis. Die Größe darf leer bleiben. Die Reihenfolge der Gruppen lässt
+sich mit den Pfeilen ändern.
+
+Ganz unten steht die Karte **Spezialshot**. Einmal den Haken setzen, dann Überschrift,
+Name, Größe, Preis und Beschreibung eintragen – fertig. Ohne Haken erscheint das Band
+gar nicht. Die Überschrift ist frei wählbar, also auch *AKTION*, *HAPPY HOUR* oder was
+sonst passt.
+
+### Anzeige
+
+![Einstellungen Anzeige](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-anzeige.png)
+
+- **Info-Slides in der Schleife**: nach wie vielen Beiträgen Timetable und Preise
+  erscheinen und wie lange sie stehen bleiben. `0` schaltet den jeweiligen Slide ab.
+  Der Zähler läuft über die Runden hinweg weiter – „nach je 5 Beiträgen" greift also
+  auch, wenn gerade nur 3 Clips aktiv sind.
+- **Logo**: eigenes Logo wählen, auf das L300-Standardlogo zurücksetzen oder ganz
+  abschalten. Die Höhe ist in Prozent der Bildschirmhöhe angegeben.
+- **Beschriftung**: Bar-Name, Untertitel und die Titel beider Info-Slides. Lässt man den
+  Bar-Namen leer, steht dort nur das Logo.
+- **Stil & Übergänge**: Fläche hinter dem Seitentitel (Blob, Balken oder ohne),
+  Hintergrundmuster (keins, dezente Punkte, Konfetti) und der Übergang.
+- **Farben & Schrift**: Hintergrund-, Akzent- und Signalfarbe, zwei Voreinstellungen,
+  optional eine eigene Schriftdatei.
+- **Anzeige drehen**: 90, 180 oder 270 Grad. Gedacht für senkrecht montierte
+  Bildschirme — der Fernseher wird gedreht aufgehängt, die Anzeige dreht mit.
+  Wirkt sofort und gilt auf jedem System gleich, auch auf dem Raspberry Pi,
+  wo die Drehung über das Betriebssystem umständlich ist.
+- **Ruhezeit**: Von–Bis, außerhalb dessen bleibt der Bildschirm schwarz. Über
+  Mitternacht hinweg funktioniert es wie bei den Clips, also auch 04:00 bis 14:00
+  für eine Bar, die nachts läuft. Unbrauchbare Zeiten schalten die Ruhezeit ab,
+  statt den Bildschirm dauerhaft schwarz zu lassen.
+- **QR-Code**: Haken setzen, Adresse und Beschriftung eintragen — dann erscheint
+  unten links auf dem Timetable ein Code. Ohne Haken bleiben die Felder ausgegraut
+  und gespeichert, es erscheint aber nichts.
+
+### System
+
+![Einstellungen System](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-system.png)
+
+- **Automatisch mit Windows starten**
+- **PIN** für die Einstellungen (nur Ziffern, leer = kein Schutz)
+- **Bildschirm**: auf welchem Monitor die Anzeige läuft. *Bildschirme nummerieren*
+  blendet kurz eine große Ziffer auf jedem Schirm ein, damit die Zuordnung klar ist.
+  Wird der gewählte Monitor abgezogen, wandert die Anzeige auf den Hauptbildschirm.
+- **Konfiguration sichern / laden** als JSON-Datei
+- **Programm beenden**

@@ -1,0 +1,84 @@
+# Die Anzeige
+
+### Timetable
+
+Der gerade laufende Act steht als **JETZT**-Karte oben, mit großem Foto, Zeitspanne und
+Zusatz wie „Live" oder „DJ-Set". Darunter folgen die nächsten Acts mit Miniaturfoto und
+der Angabe HEUTE / MORGEN / Wochentag. Die Anzeige aktualisiert sich im laufenden Betrieb,
+ohne dass jemand etwas anfassen muss.
+
+![Timetable-Anzeige](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-timetable.png)
+
+### Getränkepreise
+
+Die Gruppen stehen nebeneinander, die Anzahl der Spalten richtet sich nach dem Platz.
+Passt die Karte nicht auf den Bildschirm, verkleinert sich die Schrift automatisch,
+bis alles zu sehen ist – abgeschnitten wird nie.
+
+Darunter liegt optional der **Spezialshot**: ein Band über die volle Breite in der
+Signalfarbe, mit Überschrift, Name, Preis und einem Beschreibungstext. Gedacht für den
+Shot des Abends oder eine Aktion, die nicht in der normalen Karte untergehen soll.
+
+![Preis-Anzeige](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-preise.png)
+
+### Standbilder
+
+Plakate laufen gleichberechtigt mit den Videos in der Schleife, formatfüllend und mit
+eigener Standzeit.
+
+![Standbild in der Schleife](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-standbild.png)
+
+### Durchsage
+
+Ein Balken am unteren Bildrand, über alles gelegt — auch über ein laufendes Video.
+Eingeschaltet wird er vom Handy oder vom Einstellungsfenster aus, er steht binnen
+einer Sekunde auf jedem Bildschirm, der an derselben Konfiguration hängt, und
+blendet sich auf Wunsch nach 5 bis 60 Minuten von allein wieder aus.
+
+![Durchsage über einem laufenden Clip](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-durchsage.png)
+
+### QR-Code
+
+Unten links auf dem Timetable kann ein QR-Code mit Beschriftung stehen — z. B. auf
+die Festivalseite oder auf das ausführliche Line-up. Umlaute in der Adresse sind kein
+Problem.
+
+Der Code ist **optional**: unter *Anzeige → Beschriftung* gibt es den Haken
+**QR-Code auf dem Timetable anzeigen**. Ohne Haken bleibt der Timetable frei, Adresse
+und Beschriftung bleiben aber gespeichert — praktisch, wenn eine Bar den Code haben
+will und die nächste nicht, oder wenn er nur an einzelnen Tagen erscheinen soll.
+Ohne Adresse erscheint ebenfalls kein Code.
+
+### Ruhezeit
+
+Außerhalb der eingestellten Öffnungszeit bleibt der Bildschirm schwarz und die
+Schleife steht still — das schont Gerät und Strom. Bewegt jemand die Maus,
+erscheint kurz ein Hinweis, dass das Programm läuft und nur schläft; über die
+Einstellungen kommt man weiterhin ganz normal rein.
+
+### Gedrehte Anzeige
+
+Für senkrecht aufgehängte Fernseher lässt sich die ganze Anzeige um 90, 180 oder
+270 Grad drehen, samt Übergängen und PIN-Feld. Am Betriebssystem muss dafür nichts
+eingestellt werden — praktisch besonders am Raspberry Pi.
+
+![Timetable auf einem hochkant montierten Bildschirm](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-drehung.png)
+
+### Übergänge
+
+Vier Varianten, einstellbar unter *Anzeige → Stil & Übergänge*:
+
+| Übergang | Beschreibung |
+|---|---|
+| Weiche Überblendung | Beitrag blendet in den nächsten über (Standard) |
+| Harter Schnitt | Ohne Überblendung |
+| Logo-Blende | Eine Fläche mit dem Logo zieht auf und wieder weg |
+| Blob-Wisch | Eine organische Form fährt mit dem Logo durchs Bild |
+
+Ohne hinterlegtes Logo erscheint bei beiden Logo-Varianten der Bar-Name.
+
+| Logo-Blende | Blob-Wisch |
+|---|---|
+| ![Logo-Blende](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/uebergang-logo.png) | ![Blob-Wisch](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/uebergang-wisch.png) |
+
+Wie sich das alles einstellen lässt, steht unter [[Die Einstellungen]].
