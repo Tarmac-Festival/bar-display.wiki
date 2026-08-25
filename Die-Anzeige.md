@@ -106,7 +106,7 @@ Warum das wichtig ist: **Timetable, Zeitfenster der Clips, Ruhezeit und geplante
 Durchsagen hängen alle an der Systemuhr.** Ein Raspberry Pi hat keine
 batteriegepufferte Uhr und startet ohne Netz mit der Zeit des letzten
 Herunterfahrens — das sieht völlig plausibel aus und ist trotzdem falsch. Mehr
-dazu unter [Raspberry Pi](#raspberry-pi).
+dazu unter [[Raspberry Pi|Raspberry-Pi]].
 
 ### Übergänge
 
