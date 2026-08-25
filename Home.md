@@ -55,6 +55,7 @@ Ausführlich: [[Installieren]] · [[Bedienung]]
 - **Uhrzeit aus dem Netz** — der Raspberry Pi stellt seine Uhr gegen einen
   Zeitserver. Klappt das nicht, sagt das Programm Bescheid, statt stillschweigend
   mit der falschen Zeit zu arbeiten.
+- **Sparmodus** für schwache Geräte — ein Schalter statt drei Einstellungen.
 
 ## Wo geht es weiter
 

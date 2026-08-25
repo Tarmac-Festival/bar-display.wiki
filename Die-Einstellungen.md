@@ -108,6 +108,10 @@ sonst passt.
   Hintergrundmuster (keins, dezente Punkte, Konfetti) und der Übergang.
 - **Farben & Schrift**: Hintergrund-, Akzent- und Signalfarbe, zwei Voreinstellungen,
   optional eine eigene Schriftdatei.
+- **Sparmodus**: schaltet Hintergrundmuster, Schatten, die Form hinter dem
+  Seitentitel und alle Blenden ab und schneidet hart. Für den Raspberry Pi
+  gedacht. Die übrigen Einstellungen bleiben gespeichert — der Schalter
+  überstimmt sie nur, solange er gesetzt ist.
 - **Anzeige drehen**: 90, 180 oder 270 Grad. Gedacht für senkrecht montierte
   Bildschirme — der Fernseher wird gedreht aufgehängt, die Anzeige dreht mit.
   Wirkt sofort und gilt auf jedem System gleich, auch auf dem Raspberry Pi,

@@ -95,11 +95,44 @@ bar-display-update
 journalctl -u bar-display-kiosk -f
 ```
 
+### Wenn es ruckelt
+
+**Der Sparmodus zuerst.** Unter *Anzeige → Sparmodus* fällt alles weg, was die
+Grafikeinheit des Pi pro Bild erneut beschäftigt: das gekachelte Punktmuster,
+sämtliche Schatten, die Maske hinter dem Seitentitel, die Weichzeichner der
+Bedienflächen — und statt zu blenden wird hart geschnitten. Die Anzeige wirkt
+flacher, läuft dafür deutlich ruhiger.
+
+| Normal | Sparmodus |
+|---|---|
+| ![Normale Anzeige](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-normal.png) | ![Anzeige im Sparmodus](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-sparmodus.png) |
+
+**Videos auf 720p herunterrechnen.** Ein Pi 3B dekodiert 1080p nur mit
+Hardwareunterstützung flüssig, und die greift nicht bei jedem Format.
+
+**Läuft die Dekodierung überhaupt in Hardware?** In Chromium auf dem Pi die
+Adresse `chrome://gpu` öffnen und die Zeile *Video Decode* lesen. Steht dort
+Software, hilft das Herunterrechnen am meisten.
+
+Das Installationsskript nimmt außerdem folgende Einstellungen vor:
+
+- **`gpu_mem=128`** in der `config.txt`. Ohne genug Speicher für die
+  Grafikeinheit fällt der Pi bei 1080p auf den Hauptprozessor zurück.
+- **Chromium sparsam gestartet** — ein Renderprozess, Sparmodus für schwache
+  Geräte, kein Crash-Reporter, kein Komponenten-Update, kein Hintergrundfunk.
+- **Zwischenspeicher im RAM** statt auf der SD-Karte. Die Karte ist im
+  Dauerbetrieb das schwächste Glied; je weniger darauf geschrieben wird, desto
+  länger hält sie. Aus demselben Grund landen auch die Protokolle im RAM.
+- **WLAN-Stromsparen aus.** Sonst verzögert der Treiber die Push-Verbindung zur
+  Bedienseite, und Durchsagen vom Handy kämen mit Verspätung an.
+
 ### Ehrlicher Hinweis
 
 Der Dienst, die Anzeige im Browser, die Bedienseite und das Live-Nachladen sind
 geprüft — allerdings auf einem PC, nicht auf einem Pi. Ob 1080p auf einem Pi 3B
 wirklich flüssig läuft und ob der Speicher reicht, lässt sich nur am Gerät
 feststellen. Wenn es klemmt, sind das die wahrscheinlichsten Stellschrauben:
-Videos auf 720p herunterrechnen, das Punktmuster im Hintergrund abschalten und
-die Überblendung auf harten Schnitt stellen.
+Videos auf 720p herunterrechnen und den Sparmodus einschalten. Auch die
+Chromium-Startoptionen und `gpu_mem` sind nach bestem Wissen gesetzt, aber nicht
+am Gerät nachgemessen — ob die Videodekodierung wirklich in Hardware läuft,
+sieht nur jemand vor dem Pi über `chrome://gpu`.
