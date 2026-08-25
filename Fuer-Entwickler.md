@@ -50,7 +50,7 @@ Ausführungsrechte fehlen. Der bequeme Weg ist der Ablauf in
 Pakete für Windows und Linux und hängt sie an das Release.
 
 ```bash
-git tag v1.3.0 && git push origin v1.3.0
+git tag v1.3.1 && git push origin v1.3.1
 ```
 
 ### Reproduzierbare Releases
@@ -90,6 +90,7 @@ Zusammenfassung des Laufs.
 | `test/schedule.test.js` | Tests |
 | `pi/server.js` | Webdienst für den Raspberry Pi |
 | `pi/install.sh` | Einrichtung auf dem Pi |
+| `pi/kiosk.sh` | startet die Vollbildanzeige, wartet vorher auf den Webdienst |
 | `src/api-http.js` | Ersatz für die Electron-Brücke im Browserbetrieb |
 | `src/qr.js` | QR-Erzeugung, mitgeliefert statt nachgeladen |
 | `lib/zeitstatus.js` | fragt das System, ob die Uhr aus dem Netz kommt |
