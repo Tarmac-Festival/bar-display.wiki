@@ -29,10 +29,36 @@ http://<IP-des-Pi>:8080/einstellungen
 ```
 
 Die Seite ist für schmale Bildschirme ausgelegt. Änderungen erscheinen **sofort** auf
-der Anzeige, ohne Neustart. Was dort geht: Timetable, Preise, Spezialshot, alle Texte,
-Farben, Häufigkeiten, Zeitfenster. Was **nicht** geht: Videos, Fotos, Logo und
-Schriftart auswählen — dafür fehlt am Handy die Dateiauswahl. Die kopiert ihr in die
-Ordner auf dem Pi:
+der Anzeige, ohne Neustart. Timetable, Preise, Spezialshot, Durchsagen, alle Texte,
+Farben, Häufigkeiten und Zeitfenster lassen sich dort ändern.
+
+### Dateien vom Handy hochladen
+
+Clips, Standbilder, Act-Fotos, das Logo und eine eigene Schrift könnt ihr direkt
+vom Handy hochladen — dieselben Knöpfe wie am Rechner, nur öffnet sich statt eines
+Systemdialogs die Dateiauswahl des Telefons.
+
+![Hochladen vom Handy](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/handy-hochladen.png)
+
+Ein Balken am unteren Rand zeigt den Fortschritt; über WLAN dauert ein Video seine
+Zeit. **Fotos werden vor dem Hochladen im Browser verkleinert** — aus einem
+6-MB-Handyfoto werden rund 260 KB. Act-Fotos landen auf der Anzeige ohnehin
+quadratisch beschnitten bei wenigen hundert Pixeln, es geht also nichts verloren.
+
+Zwei Dinge, die man wissen sollte:
+
+**iPhone-Videos spielen auf einem Pi meist nicht.** iPhones nehmen standardmäßig in
+HEVC (H.265) auf, und ein Pi 3B kann das nicht dekodieren — auch nicht langsam. Das
+Programm erkennt das direkt nach dem Hochladen und sagt es, statt den Clip abends
+stillschweigend zu überspringen. Abhilfe: am iPhone unter *Einstellungen → Kamera →
+Formate* auf **Maximale Kompatibilität** stellen, oder den Clip am Rechner nach MP4
+umwandeln.
+
+**Umwandeln geht am Handy nicht.** Dafür fehlt dem Pi ffmpeg, und ein Pi 3B wäre
+damit auch viele Minuten beschäftigt. Das bleibt dem Rechner vorbehalten.
+
+Wer lieber am Rechner arbeitet, kann Dateien weiterhin einfach in die Ordner auf dem
+Pi kopieren:
 
 ```
 ~/.config/Bar Display/media      Videos und Standbilder
@@ -42,6 +68,25 @@ Ordner auf dem Pi:
 
 Praktisch: Die Konfigurationsdatei hat auf allen Systemen dasselbe Format. Ihr könnt
 also am Rechner alles einrichten und `config.json` samt Ordnern auf den Pi kopieren.
+
+### PIN für die Bedienseite
+
+Die Bedienseite ist über das Netzwerk erreichbar, und seit sich darüber Dateien
+hochladen lassen, gehört sie geschützt. Ist unter *System* eine PIN hinterlegt, fragt
+die Seite beim Öffnen danach.
+
+![PIN-Abfrage am Handy](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/handy-pin.png)
+
+- **Lesen bleibt offen.** Die Anzeige selbst holt sich ihre Konfiguration über
+  dieselbe Schnittstelle und kann keine PIN eintippen.
+- **Ändern, Hochladen und Löschen verlangen die PIN.**
+- Die PIN steht zwar in der Konfiguration, wird aber nur an angemeldete Geräte
+  ausgeliefert — aus der offen lesbaren Fassung lässt sie sich nicht ablesen.
+- Die Anmeldung gilt einen Festivaltag lang und überlebt keinen Neustart des
+  Dienstes. Wird die PIN geändert, müssen sich alle neu anmelden.
+
+Ohne PIN bleibt alles wie bisher: jeder im selben WLAN darf ändern. Für eine Bar im
+abgeschlossenen Backstage-Netz ist das in Ordnung — im offenen Gäste-WLAN eher nicht.
 
 ### Die Uhr
 

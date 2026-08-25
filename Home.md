@@ -56,6 +56,9 @@ Ausführlich: [[Installieren]] · [[Bedienung]]
   Zeitserver. Klappt das nicht, sagt das Programm Bescheid, statt stillschweigend
   mit der falschen Zeit zu arbeiten.
 - **Sparmodus** für schwache Geräte — ein Schalter statt drei Einstellungen.
+- **Dateien vom Handy** — Clips, Fotos, Logo und Schrift lassen sich am
+  Raspberry Pi direkt über die Bedienseite hochladen, ohne Rechner.
+- **PIN für die Bedienseite** — im Netzwerk darf nur ändern, wer sie kennt.
 
 ## Wo geht es weiter
 

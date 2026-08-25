@@ -129,7 +129,9 @@ sonst passt.
 ![Einstellungen System](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-system.png)
 
 - **Automatisch mit Windows starten**
-- **PIN** für die Einstellungen (nur Ziffern, leer = kein Schutz)
+- **PIN** für die Einstellungen (nur Ziffern, leer = kein Schutz). Sie schützt
+  zweierlei: das Einstellungsfenster am Bildschirm und die Bedienseite im
+  Netzwerk — siehe [[Raspberry Pi|Raspberry-Pi]].
 - **Uhrzeit**: Datum, Uhrzeit und ob sie aus dem Netz abgeglichen ist. Unter
   Windows und macOS steht dort nur die Zeit — diese Systeme haben eine
   Hardware-Uhr und halten sie selbst in Ordnung. Auf einem Raspberry Pi ist das

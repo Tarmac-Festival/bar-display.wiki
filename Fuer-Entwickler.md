@@ -93,6 +93,10 @@ Zusammenfassung des Laufs.
 | `src/api-http.js` | Ersatz für die Electron-Brücke im Browserbetrieb |
 | `src/qr.js` | QR-Erzeugung, mitgeliefert statt nachgeladen |
 | `lib/zeitstatus.js` | fragt das System, ob die Uhr aus dem Netz kommt |
+| `lib/dateiname.js` | entschärft Dateinamen, von beiden Wegen genutzt |
+| `lib/hochladen.js` | nimmt Dateien entgegen, prüft Format und Platz |
+| `lib/anmeldung.js` | PIN-Schutz der Bedienseite im Netzwerk |
+| `src/upload.js` | Dateiauswahl und Hochladen am Handy |
 | `scripts/fetch-ffmpeg.js` | holt ffmpeg für Windows, Linux und macOS nach `vendor/`, mit Prüfsumme |
 | `build/` | Programmsymbole, aus dem L300-Logo erzeugt |
 | `.github/workflows/release.yml` | baut auf GitHub alle Pakete und hängt sie an ein Release |
