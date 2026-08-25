@@ -16,7 +16,7 @@ wenn Windows es nicht direkt abspielen kann. Dafür ist ffmpeg mitgeliefert.
 
 Act-Fotos werden quadratisch beschnitten, standardmäßig mittig. Passt das nicht,
 lässt sich der Ausschnitt pro Act selbst wählen – siehe
-[Bildausschnitt wählen](#bildausschnitt-wählen). Ab ungefähr 400 px Kantenlänge
+[[Bildausschnitt wählen|Die-Einstellungen]]. Ab ungefähr 400 px Kantenlänge
 sieht es gut aus; größer schadet nicht, das Programm verkleinert beim Hochladen
 vom Handy ohnehin.
 
