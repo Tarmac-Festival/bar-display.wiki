@@ -31,11 +31,40 @@ eigener Standzeit.
 ### Durchsage
 
 Ein Balken am unteren Bildrand, über alles gelegt — auch über ein laufendes Video.
-Eingeschaltet wird er vom Handy oder vom Einstellungsfenster aus, er steht binnen
-einer Sekunde auf jedem Bildschirm, der an derselben Konfiguration hängt, und
-blendet sich auf Wunsch nach 5 bis 60 Minuten von allein wieder aus.
+Es gibt ihn auf zwei Wegen:
 
-![Durchsage über einem laufenden Clip](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-durchsage.png)
+**Von Hand**, wenn gerade etwas ansteht. Text eintippen, *Jetzt anzeigen* — der
+Balken steht binnen einer Sekunde auf jedem Bildschirm, der an derselben
+Konfiguration hängt, und blendet sich auf Wunsch nach 5 bis 60 Minuten von allein
+wieder aus.
+
+**Nach Plan**, für alles, was sich jeden Abend wiederholt. Wochentage und
+Zeitfenster wie bei den Videos, auch über Mitternacht hinweg. Der Balken erscheint
+und verschwindet von allein; niemand muss daran denken.
+
+![Durchsage mit Countdown über einem laufenden Clip](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-durchsage.png)
+
+#### Countdown
+
+Steht `{zeit}` im Text, läuft an dieser Stelle eine Uhr mit, die sekundengenau auf
+das **Ende des Zeitfensters** herunterzählt. Aus
+
+    Letzte Runde – die Bar schließt in {zeit}
+
+bei einem Fenster von 01:40 bis 02:00 wird also um 01:48:30 auf dem Bildschirm
+
+    Letzte Runde – die Bar schließt in 11:30
+
+Bei null verschwindet der Balken — das Fensterende ist zugleich das Ende der
+Anzeige. Über einer Stunde steht dort `1:05:00`, darunter `mm:ss`. Die Ziffern
+haben feste Breite, damit der Text bei jedem Sekundenwechsel ruhig stehen bleibt.
+
+Wer den Platzhalter vergisst, verliert nichts: die Zeit hängt sich dann hinten an
+den Text. Wer gar keinen Countdown will, nimmt in der jeweiligen Durchsage den
+Haken *Countdown mitlaufen lassen* weg — der Platzhalter fällt dann aus dem Text.
+
+Eine von Hand ausgelöste Durchsage hat immer Vorrang vor dem Plan. Passen mehrere
+Pläne gleichzeitig, gilt der oberste in der Liste.
 
 ### QR-Code
 

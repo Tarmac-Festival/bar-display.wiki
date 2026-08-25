@@ -42,6 +42,12 @@ Ausführlich: [[Installieren]] · [[Bedienung]]
 - **Durchsage** — ein Balken über die ganze Breite, vom Handy in Sekunden
   eingeblendet. Legt sich über alles, auch über laufende Videos, und blendet
   sich auf Wunsch nach 5 bis 60 Minuten von allein wieder aus.
+- **Geplante Durchsagen** — Wochentage und Zeitfenster wie bei den Videos, also
+  z. B. *Fr + Sa, 01:40–02:00*. Erscheinen und verschwinden von allein, jeden
+  Festivaltag aufs Neue.
+- **Countdown im Balken** — mit `{zeit}` im Text läuft eine Uhr mit, die
+  sekundengenau auf das Ende des Fensters herunterzählt: „Letzte Runde – die Bar
+  schließt in 11:30"
 - **Ruhezeit** — außerhalb der Öffnungszeiten bleibt der Bildschirm schwarz und
   die Schleife steht still. Schont das Gerät und spart Strom.
 - **QR-Code** auf dem Timetable, der auf eure Festivalseite zeigt – abschaltbar,

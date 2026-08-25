@@ -19,6 +19,24 @@ Im Browserbetrieb steht auf demselben Reiter eine **Vorschau**: so sehen
 Timetable und Preise gerade aus, ohne zum Bildschirm zu laufen. Videos werden
 darin weggelassen, damit die Vorschau den Pi nicht zusätzlich belastet.
 
+Darunter liegen die **geplanten Durchsagen**.
+
+![Geplante Durchsagen](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-durchsage-plan.png)
+
+Pro Eintrag: Text, Wochentage, Von–Bis und zwei Haken.
+
+- **aktiv** schaltet einen Eintrag vorübergehend ab, ohne ihn zu löschen.
+- **{zeit} einfügen** setzt den Platzhalter dort ein, wo der Cursor gerade steht.
+- **Countdown mitlaufen lassen** bestimmt, ob die Uhr überhaupt zählt.
+- Die Pfeile rechts ändern die Reihenfolge — bei gleichzeitig passenden Plänen
+  gewinnt der oberste.
+- Neben *aktiv* steht in Klartext, was der Eintrag gerade tut: „läuft gerade –
+  noch 10:54", „Sa+So 08:00-09:30", „abgeschaltet" oder ein roter Hinweis, wenn
+  Text oder Wochentag fehlen und deshalb nie etwas erscheinen würde.
+
+**Vorlage „Bar schließt"** legt einen fertigen Eintrag mit Countdown an, bei dem
+nur noch die Uhrzeiten anzupassen sind.
+
 ### Videos
 
 ![Einstellungen Videos](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-videos.png)
