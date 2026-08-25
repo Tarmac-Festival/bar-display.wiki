@@ -126,8 +126,20 @@ sonst passt.
   erscheinen und wie lange sie stehen bleiben. `0` schaltet den jeweiligen Slide ab.
   Der Zähler läuft über die Runden hinweg weiter – „nach je 5 Beiträgen" greift also
   auch, wenn gerade nur 3 Clips aktiv sind.
-- **Logo**: eigenes Logo wählen, auf das L300-Standardlogo zurücksetzen oder ganz
-  abschalten. Die Höhe ist in Prozent der Bildschirmhöhe angegeben.
+- **Logo**: Zwei Logos sind mitgeliefert und mit einem Klick wählbar – das
+  **L300-Zeichen** und der **TARMAC-Schriftzug**. Beim Wechsel stellt sich die
+  Höhe passend mit ein: der Schriftzug ist mit 7,8:1 sehr breit und braucht eine
+  kleinere Zahl als das kompakte Zeichen. Daneben lässt sich ein eigenes Logo
+  hochladen oder das Logo ganz abschalten.
+
+  ![Logo-Auswahl](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-logo.png)
+
+  | L300-Zeichen | TARMAC-Schriftzug |
+  |---|---|
+  | ![Anzeige mit L300-Logo](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/logo-l300.png) | ![Anzeige mit dem Schriftzug](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/logo-wortmarke.png) |
+
+  Die Höhe ist in Prozent der Bildschirmhöhe angegeben. Sehr breite Logos werden
+  zusätzlich in der Breite gedeckelt, damit sie die Kopfzeile nicht sprengen.
 - **Beschriftung**: Bar-Name, Untertitel und die Titel beider Info-Slides. Lässt man den
   Bar-Namen leer, steht dort nur das Logo.
 - **Stil & Übergänge**: Fläche hinter dem Seitentitel (Blob, Balken oder ohne),

@@ -86,7 +86,7 @@ Zusammenfassung des Laufs.
 | `src/player.*` | die Vollbild-Anzeige: Schleife, Übergänge, Slides |
 | `src/settings.*` | das Einstellungsfenster |
 | `src/fonts/` | Josefin Sans (Open Font License, Lizenztext liegt bei) |
-| `src/branding/` | das mitgelieferte L300-Standardlogo |
+| `src/branding/` | die mitgelieferten Logos (L300-Zeichen und TARMAC-Schriftzug) |
 | `test/schedule.test.js` | Tests |
 | `pi/server.js` | Webdienst für den Raspberry Pi |
 | `pi/install.sh` | Einrichtung auf dem Pi |

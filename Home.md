@@ -32,7 +32,8 @@ Ausführlich: [[Installieren]] · [[Bedienung]]
 - **Häufigkeit einstellbar** – z. B. Timetable nach je 3 Beiträgen, Preise nach je 5.
 - **Festival-Design** in Purpur, Neongrün und Signalorange, mit Josefin Sans.
   Farben, Titel, Muster und Titelfläche sind einstellbar.
-- **Eigenes Logo**, mit dem L300-Logo als Standard.
+- **Zwei Logos liegen bei** – das L300-Zeichen und der TARMAC-Schriftzug –
+  und ein eigenes lässt sich jederzeit hochladen.
 - **Übergänge**: weiche Überblendung, harter Schnitt, Logo-Blende, Blob-Wisch.
 - **Zweiter Monitor** – die Anzeige kann auf einem eigenen Bildschirm laufen, während
   die Einstellungen auf dem Hauptbildschirm geöffnet bleiben.
