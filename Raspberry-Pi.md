@@ -44,6 +44,7 @@ Ein Balken am unteren Rand zeigt den Fortschritt; über WLAN dauert ein Video se
 Zeit. **Fotos werden vor dem Hochladen im Browser verkleinert** — aus einem
 6-MB-Handyfoto werden rund 260 KB. Act-Fotos landen auf der Anzeige ohnehin
 quadratisch beschnitten bei wenigen hundert Pixeln, es geht also nichts verloren.
+Welcher Teil des Fotos das ist, lässt sich pro Act wählen — auch am Handy.
 
 Zwei Dinge, die man wissen sollte:
 

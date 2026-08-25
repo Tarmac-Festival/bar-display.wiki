@@ -24,6 +24,8 @@ Ausführlich: [[Installieren]] · [[Bedienung]]
   *Fr + Sa, 20:00–02:00*. Fenster über Mitternacht funktionieren.
 - **Timetable** mit Datum, Uhrzeit, Act und optionalem Foto. Die Anzeige hebt den
   laufenden Act hervor und zeigt darunter die nächsten. Vergangenes verschwindet von selbst.
+- **Bildausschnitt wählbar** — pro Act festlegen, welcher Teil des Fotos zu sehen
+  ist. Kein abgeschnittener Kopf mehr bei Hochformat-Bildern.
 - **Getränkepreise** in Gruppen, mit Größe und Preis.
 - **Spezialshot** – ein hervorgehobenes Band über die volle Breite unter den
   Preisspalten, mit eigener Überschrift, Preis und Beschreibungstext.

@@ -14,8 +14,11 @@
 Beim Hinzufügen prüft das Programm jedes Video und bietet die Umwandlung nach MP4 an,
 wenn Windows es nicht direkt abspielen kann. Dafür ist ffmpeg mitgeliefert.
 
-Act-Fotos werden mittig quadratisch beschnitten – ein etwa quadratischer Ausschnitt mit
-dem Motiv in der Mitte sieht am besten aus, ab ungefähr 400 px Kantenlänge.
+Act-Fotos werden quadratisch beschnitten, standardmäßig mittig. Passt das nicht,
+lässt sich der Ausschnitt pro Act selbst wählen – siehe
+[Bildausschnitt wählen](#bildausschnitt-wählen). Ab ungefähr 400 px Kantenlänge
+sieht es gut aus; größer schadet nicht, das Programm verkleinert beim Hochladen
+vom Handy ohnehin.
 
 ## Wo die Daten liegen
 

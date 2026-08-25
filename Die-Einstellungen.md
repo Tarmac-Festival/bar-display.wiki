@@ -71,6 +71,8 @@ Act ist in der Tabelle farbig hinterlegt, vergangene sind ausgegraut.
 
 - **Foto**: Klick auf *+ Foto* wählt ein Bild, Klick auf die Miniatur tauscht es,
   das rote × entfernt es.
+- **Ausschnitt**: der kleine Knopf unten rechts auf der Miniatur öffnet die
+  Ausschnittwahl — siehe unten.
 - **Nach Zeit sortieren** bringt die Liste in die richtige Reihenfolge.
 - **Vergangene löschen** räumt nach dem Festival auf.
 - **Unbenutzte Fotos aufräumen** löscht Bilder, die keinem Act mehr zugeordnet sind.
@@ -78,6 +80,30 @@ Act ist in der Tabelle farbig hinterlegt, vergangene sind ausgegraut.
 
 Endet ein Act nach Mitternacht, einfach `23:00` bis `01:30` eintragen – das Programm
 erkennt den Tageswechsel selbst.
+
+#### Bildausschnitt wählen
+
+Die Anzeige beschneidet Act-Fotos auf eine quadratische, organisch geformte Fläche.
+Ohne Zutun sitzt der Ausschnitt mittig – bei einem Hochformat trifft das gern den
+Bauch statt des Gesichts:
+
+| mittig (Standard) | selbst gewählt |
+|---|---|
+| ![Foto mittig beschnitten](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/foto-mittig.png) | ![Foto mit gewähltem Ausschnitt](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/foto-ausschnitt.png) |
+
+Der Knopf unten rechts auf der Miniatur öffnet dafür ein Fenster:
+
+![Ausschnitt wählen](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-ausschnitt.png)
+
+- **Bild verschieben**, bis der richtige Teil im Fenster steht — mit der Maus
+  ziehen, am Handy mit dem Finger.
+- **Vergrößern** holt einen kleineren Ausschnitt heran, bis zum Vierfachen.
+- **Zurücksetzen** stellt wieder auf mittig.
+
+Das Fenster hat dieselbe Form und denselben Zuschnitt wie die Anzeige — was dort
+steht, steht später auch auf dem Bildschirm. Der Ausschnitt gehört zum Act, nicht
+zur Bilddatei: dasselbe Foto kann bei zwei Acts unterschiedlich sitzen, und beim
+*Timetable weitergeben* wandert er mit.
 
 ### Getränkepreise
 
