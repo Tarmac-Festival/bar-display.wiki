@@ -50,7 +50,7 @@ Ausführungsrechte fehlen. Der bequeme Weg ist der Ablauf in
 Pakete für Windows und Linux und hängt sie an das Release.
 
 ```bash
-git tag v1.1.1 && git push origin v1.1.1
+git tag v1.2.0 && git push origin v1.2.0
 ```
 
 ### Reproduzierbare Releases
