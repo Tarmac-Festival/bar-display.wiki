@@ -93,6 +93,21 @@ eingestellt werden — praktisch besonders am Raspberry Pi.
 
 ![Timetable auf einem hochkant montierten Bildschirm](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-drehung.png)
 
+### Wenn die Uhr nicht steht
+
+Läuft die Systemuhr nicht gegen einen Zeitserver, färbt sich die Uhrzeit unten
+rechts orange und bekommt ein Warndreieck. Absichtlich klein — Gäste sollen keine
+Fehlermeldung sehen, das Barpersonal aber merken, dass etwas nicht stimmt. Im
+Klartext steht es unter *System → Uhrzeit*.
+
+![Anzeige mit Hinweis auf die ungestellte Uhr](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-uhr-warnung.png)
+
+Warum das wichtig ist: **Timetable, Zeitfenster der Clips, Ruhezeit und geplante
+Durchsagen hängen alle an der Systemuhr.** Ein Raspberry Pi hat keine
+batteriegepufferte Uhr und startet ohne Netz mit der Zeit des letzten
+Herunterfahrens — das sieht völlig plausibel aus und ist trotzdem falsch. Mehr
+dazu unter [Raspberry Pi](#raspberry-pi).
+
 ### Übergänge
 
 Vier Varianten, einstellbar unter *Anzeige → Stil & Übergänge*:

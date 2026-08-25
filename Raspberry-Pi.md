@@ -43,6 +43,40 @@ Ordner auf dem Pi:
 Praktisch: Die Konfigurationsdatei hat auf allen Systemen dasselbe Format. Ihr könnt
 also am Rechner alles einrichten und `config.json` samt Ordnern auf den Pi kopieren.
 
+### Die Uhr
+
+Ein Raspberry Pi hat **keine batteriegepufferte Uhr**. Ohne Abgleich aus dem Netz
+startet er mit der Zeit des letzten Herunterfahrens. Das sieht plausibel aus und
+ist trotzdem falsch — und daran hängt alles: Timetable, Zeitfenster der Clips,
+Ruhezeit und die geplanten Durchsagen greifen dann zur falschen Stunde, ohne dass
+irgendwo eine Fehlermeldung erscheint.
+
+Das Installationsskript richtet deshalb ein:
+
+- **systemd-timesyncd** holt die Zeit von `pool.ntp.org`, mit
+  `time.cloudflare.com` und `time.google.com` als Rückfall.
+- Zusätzlich wird **der eigene WLAN-Router** als Zeitquelle eingetragen. Auf einem
+  Flugplatz ohne Internet beantwortet der oft die Zeitanfrage — immer noch besser
+  als gar kein Abgleich.
+- **fake-hwclock** merkt sich die Zeit beim Herunterfahren, damit der Pi nach
+  einem Stromausfall wenigstens nicht im Jahr 1970 landet.
+
+Nach der Einrichtung sagt das Skript, ob der Abgleich durchgekommen ist. Später
+prüfen:
+
+```bash
+timedatectl status
+```
+
+Der Dienst startet absichtlich auch **ohne** geglückten Zeitabgleich — eine
+laufende Anzeige mit Warnhinweis ist besser als ein schwarzer Bildschirm. Der
+Hinweis erscheint dann klein auf der Anzeige und im Klartext unter
+*System → Uhrzeit*.
+
+> Ohne jeden Netzzugang kann sich der Pi die Zeit nirgends holen. Dann bleibt nur,
+> sie einmalig von Hand zu stellen: `sudo date -s "2026-08-28 17:30"` — und danach
+> den Pi nicht vom Strom zu nehmen.
+
 ### Was der Pi leisten muss
 
 | | |

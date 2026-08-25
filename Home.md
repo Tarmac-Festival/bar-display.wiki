@@ -52,6 +52,9 @@ Ausführlich: [[Installieren]] · [[Bedienung]]
   die Schleife steht still. Schont das Gerät und spart Strom.
 - **QR-Code** auf dem Timetable, der auf eure Festivalseite zeigt – abschaltbar,
   ohne dass die Adresse verloren geht.
+- **Uhrzeit aus dem Netz** — der Raspberry Pi stellt seine Uhr gegen einen
+  Zeitserver. Klappt das nicht, sagt das Programm Bescheid, statt stillschweigend
+  mit der falschen Zeit zu arbeiten.
 
 ## Wo geht es weiter
 

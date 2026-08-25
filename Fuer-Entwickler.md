@@ -92,6 +92,7 @@ Zusammenfassung des Laufs.
 | `pi/install.sh` | Einrichtung auf dem Pi |
 | `src/api-http.js` | Ersatz für die Electron-Brücke im Browserbetrieb |
 | `src/qr.js` | QR-Erzeugung, mitgeliefert statt nachgeladen |
+| `lib/zeitstatus.js` | fragt das System, ob die Uhr aus dem Netz kommt |
 | `scripts/fetch-ffmpeg.js` | holt ffmpeg für Windows, Linux und macOS nach `vendor/`, mit Prüfsumme |
 | `build/` | Programmsymbole, aus dem L300-Logo erzeugt |
 | `.github/workflows/release.yml` | baut auf GitHub alle Pakete und hängt sie an ein Release |

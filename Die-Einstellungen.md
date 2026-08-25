@@ -3,11 +3,16 @@
 Das Einstellungsfenster hat sechs Reiter. Am Handy (Raspberry Pi) sind es dieselben,
 nur untereinander statt nebeneinander — siehe [[Raspberry Pi]].
 
+Die Reiter stehen nach Häufigkeit: **Durchsage, Timetable, Getränkepreise,
+Videos, Anzeige, System.** Vorn steht, was jeden Abend angefasst wird; hinten,
+was einmal beim Aufbau eingestellt wird. Beim Öffnen ist *Durchsage* aktiv —
+am Rechner wie am Handy.
+
 ### Durchsage
 
 ![Einstellungen Durchsage](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-durchsage.png)
 
-Der erste Reiter, und am Handy gleich geöffnet — dafür kommt man meistens her.
+Der erste Reiter — dafür kommt man meistens her.
 Text eintippen, **Jetzt anzeigen** — der Balken steht binnen einer Sekunde auf
 allen Bildschirmen, die an derselben Konfiguration hängen. **Ausblenden** nimmt
 ihn wieder weg. Beide Knöpfe speichern sofort, ohne den Speichern-Knopf oben.
@@ -121,6 +126,10 @@ sonst passt.
 
 - **Automatisch mit Windows starten**
 - **PIN** für die Einstellungen (nur Ziffern, leer = kein Schutz)
+- **Uhrzeit**: Datum, Uhrzeit und ob sie aus dem Netz abgeglichen ist. Unter
+  Windows und macOS steht dort nur die Zeit — diese Systeme haben eine
+  Hardware-Uhr und halten sie selbst in Ordnung. Auf einem Raspberry Pi ist das
+  die wichtigste Zeile im ganzen Fenster.
 - **Bildschirm**: auf welchem Monitor die Anzeige läuft. *Bildschirme nummerieren*
   blendet kurz eine große Ziffer auf jedem Schirm ein, damit die Zuordnung klar ist.
   Wird der gewählte Monitor abgezogen, wandert die Anzeige auf den Hauptbildschirm.
