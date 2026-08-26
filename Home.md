@@ -24,6 +24,8 @@ Ausführlich: [[Installieren]] · [[Bedienung]]
   *Fr + Sa, 20:00–02:00*. Fenster über Mitternacht funktionieren.
 - **Timetable** mit Datum, Uhrzeit, Act und optionalem Foto. Die Anzeige hebt den
   laufenden Act hervor und zeigt darunter die nächsten. Vergangenes verschwindet von selbst.
+- **Zeiten für starke Lichteffekte** — eigene Liste mit Warnzeichen im Timetable
+  und optionaler Übersichtsseite fürs ganze Wochenende.
 - **Bildausschnitt wählbar** — pro Act festlegen, welcher Teil des Fotos zu sehen
   ist. Kein abgeschnittener Kopf mehr bei Hochformat-Bildern.
 - **Datum und Uhrzeit tippen statt klicken** — `3.10.26`, `031026` oder

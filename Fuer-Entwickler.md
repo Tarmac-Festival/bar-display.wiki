@@ -135,7 +135,7 @@ Zusammenfassung des Laufs.
 | `src/player.*` | die Vollbild-Anzeige: Schleife, Übergänge, Slides |
 | `src/settings.*` | das Einstellungsfenster |
 | `src/fonts/` | Josefin Sans (Open Font License, Lizenztext liegt bei) |
-| `src/branding/` | die mitgelieferten Logos (L300-Zeichen und TARMAC-Schriftzug) |
+| `src/branding/` | die mitgelieferten Logos und das Warnzeichen für Lichteffekte |
 | `test/schedule.test.js` | Tests der Rechenlogik aus `src/common.js` |
 | `test/dienst.test.js` | Tests des Webdienstes: Stand der Fassung, Formathinweise |
 | `test/e2e/` | Playwright: das laufende Programm in Browser und Electron |

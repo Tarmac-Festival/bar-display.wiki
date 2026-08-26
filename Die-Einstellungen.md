@@ -122,6 +122,9 @@ Act ist in der Tabelle farbig hinterlegt, vergangene sind ausgegraut.
   das rote × entfernt es.
 - **Ausschnitt**: der kleine Knopf unten rechts auf der Miniatur öffnet die
   Ausschnittwahl — siehe unten.
+- **Starke Lichteffekte**: darunter die eigene Liste — Datum, Von, Bis und eine
+  Bemerkung. Eine Zeile ohne Endzeit wird rot umrandet, weil sie auf der Anzeige
+  nicht erscheint. Siehe [[Starke Lichteffekte|Die-Anzeige]].
 - **Nach Zeit sortieren** bringt die Liste in die richtige Reihenfolge.
 - **Vergangene löschen** räumt nach dem Festival auf.
 - **Unbenutzte Fotos aufräumen** löscht Bilder, die keinem Act mehr zugeordnet sind.

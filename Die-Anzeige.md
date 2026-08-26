@@ -128,6 +128,44 @@ batteriegepufferte Uhr und startet ohne Netz mit der Zeit des letzten
 Herunterfahrens — das sieht völlig plausibel aus und ist trotzdem falsch. Mehr
 dazu unter [[Raspberry Pi|Raspberry-Pi]].
 
+### Starke Lichteffekte
+
+Stroboskop, Blitzer und harte Strahlenoptik sind für Menschen mit
+Photosensibilität kein Deko-Detail, sondern ein Grund, den Raum zu verlassen.
+Deshalb gilt hier eine andere Messlatte als beim übrigen Programm: **eine
+ungefähre Angabe ist schlechter als gar keine.**
+
+Die Zeiten stehen in einer eigenen Liste unter *Timetable → Starke
+Lichteffekte* — nicht am Act. Eine Lichtphase fängt mitten in einem Set an,
+läuft über zwei Acts hinweg oder liegt in einer Pause; wer sich darauf verlässt,
+muss die echte Zeitspanne sehen und nicht die des DJs, der zufällig gerade
+spielt. **Ein Eintrag ohne Endzeit wird nicht angezeigt.**
+
+Auf dem Timetable erscheint beides: betroffene Acts bekommen das Warnzeichen,
+und die Lichtphase steht zusätzlich als eigene Zeile mit ihrer eigenen Zeit.
+
+![Lichteffekte im Timetable](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-lichteffekte-timetable.png)
+
+Läuft gerade eine, steht sie als Balken über der Liste — nicht in einer
+Tabellenzeile, aus der man sie erst heraussuchen müsste.
+
+![Laufende Lichtphase](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-lichteffekte-jetzt.png)
+
+Optional läuft eine **eigene Seite fürs ganze Wochenende** in der Schleife mit,
+nach Tagen sortiert. Sie ist ab Werk aus; einschalten über *Zeigen nach je…
+Beiträgen* im selben Reiter. Vergangenes fällt von selbst heraus.
+
+![Übersicht der Lichteffekte](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-lichteffekte.png)
+
+Das Warnzeichen sitzt überall auf einer weißen Plakette. Die gelieferte Grafik
+ist für hellen Grund gezeichnet — schwarzes Dreieck, schwarzer Scheinwerfer —
+und wäre auf dem dunklen Hintergrund der Anzeige kaum zu sehen. Eine Warnung,
+die niemand liest, ist keine.
+
+Der Knopf **Doku öffnen** oben rechts führt zu einem hinterlegten Dokument, in
+dem die Crew nachschlagen kann. Die Adresse steht in denselben Einstellungen;
+am Rechner geht der Systembrowser auf, am Handy ein neuer Tab.
+
 ### Übergänge
 
 Einstellbar unter *Anzeige → Stil & Übergänge*:
