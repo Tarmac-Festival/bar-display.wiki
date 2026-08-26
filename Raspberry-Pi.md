@@ -34,8 +34,9 @@ die Vollbildanzeige. Nach dem Neustart läuft alles von allein.
 
 ### Bedienung vom Handy
 
-Am Pi gibt es keine Tastatur. Die Einstellungen laufen deshalb über das Netzwerk —
-im selben WLAN im Browser aufrufen:
+Am Pi gibt es keine Tastatur. Die Einstellungen laufen deshalb über das Netzwerk.
+Das geht inzwischen auf jedem System gleich, siehe
+[[Bedienung vom Handy|Bedienung-vom-Handy]] — im selben WLAN im Browser aufrufen:
 
 ```
 http://<IP-des-Pi>:8080/einstellungen

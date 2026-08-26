@@ -6,6 +6,7 @@
 - [[Bedienung]]
 - [[Die Anzeige]]
 - [[Die Einstellungen]]
+- [[Bedienung vom Handy]]
 - [[Mehrere Bars ausstatten]]
 
 **Besonderes**

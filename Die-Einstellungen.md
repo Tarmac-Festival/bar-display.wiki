@@ -170,6 +170,8 @@ sonst passt.
 - **PIN** für die Einstellungen (nur Ziffern, leer = kein Schutz). Sie schützt
   zweierlei: das Einstellungsfenster am Bildschirm und die Bedienseite im
   Netzwerk — siehe [[Raspberry Pi|Raspberry-Pi]].
+- **Bedienung vom Handy**: Adresse, QR-Code, Port und der Startbildhinweis –
+  siehe [[Bedienung vom Handy|Bedienung-vom-Handy]].
 - **Uhrzeit**: Datum, Uhrzeit und ob sie aus dem Netz abgeglichen ist. Unter
   Windows und macOS steht dort nur die Zeit — diese Systeme haben eine
   Hardware-Uhr und halten sie selbst in Ordnung. Auf einem Raspberry Pi ist das

@@ -88,7 +88,8 @@ Zusammenfassung des Laufs.
 | `src/fonts/` | Josefin Sans (Open Font License, Lizenztext liegt bei) |
 | `src/branding/` | die mitgelieferten Logos (L300-Zeichen und TARMAC-Schriftzug) |
 | `test/schedule.test.js` | Tests |
-| `pi/server.js` | Webdienst für den Raspberry Pi |
+| `lib/webserver.js` | der Webdienst, von Electron und vom Pi gestartet |
+| `pi/server.js` | startet den Dienst auf dem Pi und verwaltet dort die Konfiguration |
 | `pi/install.sh` | Einrichtung auf dem Pi |
 | `pi/kiosk.sh` | startet die Vollbildanzeige, wartet vorher auf den Webdienst |
 | `src/api-http.js` | Ersatz für die Electron-Brücke im Browserbetrieb |
