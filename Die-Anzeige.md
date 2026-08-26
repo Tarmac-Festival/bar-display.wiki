@@ -9,7 +9,7 @@ ohne dass jemand etwas anfassen muss.
 
 ![Timetable-Anzeige](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-timetable.png)
 
-### Getränkepreise
+### Getränke und Speisen
 
 Die Gruppen stehen nebeneinander, die Anzahl der Spalten richtet sich nach dem Platz.
 Passt die Karte nicht auf den Bildschirm, verkleinert sich die Schrift automatisch,

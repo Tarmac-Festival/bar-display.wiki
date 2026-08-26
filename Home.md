@@ -31,7 +31,9 @@ Ausführlich: [[Installieren]] · [[Bedienung]]
 - **Datum und Uhrzeit tippen statt klicken** — `3.10.26`, `031026` oder
   `2026-10-03` führen zum selben Ergebnis. Die Auswahl gibt es weiterhin,
   über den Knopf daneben.
-- **Getränkepreise** in Gruppen, mit Größe und Preis.
+- **Getränke und Speisen** in Gruppen. Jede Gruppe entscheidet selbst, wie sie
+  aussieht: kompakt mit Punktlinie, oder mit Foto und Beschreibung für einen
+  Essenstand. Pro Gruppe lässt sich etwas hervorheben.
 - **Spezialshot** – ein hervorgehobenes Band über die volle Breite unter den
   Preisspalten, mit eigener Überschrift, Preis und Beschreibungstext.
 - **Häufigkeit einstellbar** – z. B. Timetable nach je 3 Beiträgen, Preise nach je 5.

@@ -67,7 +67,7 @@ xattr -dr com.apple.quarantine "/Applications/Bar Display.app"
 2. **ESC** drücken, um in die Einstellungen zu kommen.
 3. Unter *System* den Haken bei **Automatisch mit dem System starten** setzen.
 4. Unter *Videos* die Clips und Plakate hinzufügen, unter *Timetable* das Programm
-   eintragen, unter *Getränkepreise* die Karte pflegen.
+   eintragen, unter *Karte* die Getränke und Speisen pflegen.
 5. **Speichern** – die Anzeige übernimmt die Änderungen sofort. Der Beitrag, der
    gerade läuft, läuft dabei zu Ende; die Schleife fängt nicht von vorn an.
 
