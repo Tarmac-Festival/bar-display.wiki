@@ -64,10 +64,14 @@ Zwei Dinge, die man wissen sollte:
 
 **iPhone-Videos spielen auf einem Pi meist nicht.** iPhones nehmen standardmäßig in
 HEVC (H.265) auf, und ein Pi 3B kann das nicht dekodieren — auch nicht langsam. Das
-Programm erkennt das direkt nach dem Hochladen und sagt es, statt den Clip abends
-stillschweigend zu überspringen. Abhilfe: am iPhone unter *Einstellungen → Kamera →
-Formate* auf **Maximale Kompatibilität** stellen, oder den Clip am Rechner nach MP4
-umwandeln.
+Programm schaut direkt nach dem Hochladen in die Datei und sagt es, statt den Clip
+abends stillschweigend zu überspringen. Abhilfe: am iPhone unter *Einstellungen →
+Kamera → Formate* auf **Maximale Kompatibilität** stellen, oder den Clip am Rechner
+nach MP4 umwandeln.
+
+Hängt die Anzeige dagegen an einem **Rechner**, fällt die Warnung milder aus: die
+meisten Rechner spielen HEVC ab. Der Hinweis nennt dann nur den Weg für den Fall,
+dass der Clip doch übersprungen wird.
 
 **Umwandeln geht am Handy nicht.** Dafür fehlt dem Pi ffmpeg, und ein Pi 3B wäre
 damit auch viele Minuten beschäftigt. Das bleibt dem Rechner vorbehalten.

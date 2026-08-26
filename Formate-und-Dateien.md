@@ -35,6 +35,8 @@ Unter Windows liegt alles in `%APPDATA%\Bar Display\`, unter Linux in
 | Eigene Schrift | `fonts/` |
 
 Vor jedem Speichern legt das Programm eine Sicherungskopie der letzten Fassung an.
+In der Konfiguration steht außerdem `stand` – eine fortlaufende Nummer, an der
+Handy und Einstellungsfenster erkennen, ob sie noch auf demselben Stand sind.
 
 Der Autostart wird unter Windows im Anmelde-Autostart eingetragen, unter Linux als
 `~/.config/autostart/bar-display.desktop`.

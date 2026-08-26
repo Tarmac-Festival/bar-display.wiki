@@ -68,7 +68,8 @@ xattr -dr com.apple.quarantine "/Applications/Bar Display.app"
 3. Unter *System* den Haken bei **Automatisch mit dem System starten** setzen.
 4. Unter *Videos* die Clips und Plakate hinzufügen, unter *Timetable* das Programm
    eintragen, unter *Getränkepreise* die Karte pflegen.
-5. **Speichern** – die Anzeige übernimmt die Änderungen sofort.
+5. **Speichern** – die Anzeige übernimmt die Änderungen sofort. Der Beitrag, der
+   gerade läuft, läuft dabei zu Ende; die Schleife fängt nicht von vorn an.
 
 > Der Bar-PC braucht kein Node.js und keine Internetverbindung. Alles Nötige – auch die
 > Schrift und ffmpeg – steckt im Programm.

@@ -60,7 +60,9 @@ Bildschirm, verschieben geht mit den Pfeilen links.
 - Das Fähnchen rechts zeigt live an, ob der Beitrag gerade läuft, pausiert oder
   deaktiviert ist – inklusive der Zeitfenster im Klartext.
 - **Clips prüfen & umwandeln** testet alle Videos und bietet an, nicht abspielbare
-  Formate nach MP4 umzurechnen.
+  Formate nach MP4 umzurechnen. Der Knopf gibt es nur am Rechner mit der Anzeige:
+  ob ein Clip läuft, kann nur das Gerät beantworten, das ihn zeigen soll — nicht
+  der Browser eines Handys nebenan.
 
 ### Timetable
 
