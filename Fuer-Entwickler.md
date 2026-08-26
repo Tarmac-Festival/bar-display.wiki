@@ -150,6 +150,7 @@ Zusammenfassung des Laufs.
 | `src/eingabefelder.js` | macht Datums- und Uhrzeitfelder betippbar |
 | `lib/zeitstatus.js` | fragt das System, ob die Uhr aus dem Netz kommt |
 | `lib/dateiname.js` | entschärft Dateinamen, von beiden Wegen genutzt |
+| `lib/fotos.js` | welche Fotos benutzt werden — die eine Antwort fürs Aufräumen |
 | `lib/hochladen.js` | nimmt Dateien entgegen, prüft Format und Platz |
 | `lib/anmeldung.js` | PIN-Schutz der Bedienseite im Netzwerk |
 | `src/upload.js` | Dateiauswahl und Hochladen am Handy |

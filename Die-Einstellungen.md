@@ -127,7 +127,9 @@ Act ist in der Tabelle farbig hinterlegt, vergangene sind ausgegraut.
   nicht erscheint. Siehe [[Starke Lichteffekte|Die-Anzeige]].
 - **Nach Zeit sortieren** bringt die Liste in die richtige Reihenfolge.
 - **Vergangene löschen** räumt nach dem Festival auf.
-- **Unbenutzte Fotos aufräumen** löscht Bilder, die keinem Act mehr zugeordnet sind.
+- **Unbenutzte Fotos aufräumen** löscht Bilder, die nirgends mehr vorkommen —
+  weder bei einem Act noch bei einer Position auf der Karte, einer Gruppen-
+  Hervorhebung oder dem Spezialshot.
 - **Timetable weitergeben / übernehmen**: siehe [[Mehrere Bars ausstatten]].
 
 Endet ein Act nach Mitternacht, einfach `23:00` bis `01:30` eintragen – das Programm
