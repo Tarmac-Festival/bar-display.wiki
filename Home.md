@@ -37,7 +37,8 @@ Ausführlich: [[Installieren]] · [[Bedienung]]
   Farben, Titel, Muster und Titelfläche sind einstellbar.
 - **Zwei Logos liegen bei** – das L300-Zeichen und der TARMAC-Schriftzug –
   und ein eigenes lässt sich jederzeit hochladen.
-- **Übergänge**: weiche Überblendung, harter Schnitt, Logo-Blende, Blob-Wisch.
+- **Übergänge**: sieben Varianten – oder **abwechselnd**, dann wechseln sich die
+  angehakten ab, ohne dass zweimal hintereinander derselbe kommt.
 - **Zweiter Monitor** – die Anzeige kann auf einem eigenen Bildschirm laufen, während
   die Einstellungen auf dem Hauptbildschirm geöffnet bleiben.
 - **Jedes Bildschirmformat** – 16:9, 16:10, 4:3, Ultrawide und Hochformat.

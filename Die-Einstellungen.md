@@ -193,7 +193,9 @@ sonst passt.
 - **Beschriftung**: Bar-Name, Untertitel und die Titel beider Info-Slides. Lässt man den
   Bar-Namen leer, steht dort nur das Logo.
 - **Stil & Übergänge**: Fläche hinter dem Seitentitel (Blob, Balken oder ohne),
-  Hintergrundmuster (keins, dezente Punkte, Konfetti) und der Übergang.
+  Hintergrundmuster (keins, dezente Punkte, Konfetti) und der Übergang. Bei
+  *Abwechselnd* erscheint darunter die Liste, welche mitmachen sollen —
+  siehe [[Übergänge|Die-Anzeige]].
 - **Farben & Schrift**: Hintergrund-, Akzent- und Signalfarbe, zwei Voreinstellungen,
   optional eine eigene Schriftdatei.
 - **Sparmodus**: schaltet Hintergrundmuster, Schatten, die Form hinter dem
