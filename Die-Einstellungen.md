@@ -66,7 +66,28 @@ Bildschirm, verschieben geht mit den Pfeilen links.
 
 ![Einstellungen Timetable](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-timetable.png)
 
-Eine Zeile pro Act: Datum, Von, Bis, Name und ein optionaler Zusatz. Der gerade laufende
+Eine Zeile pro Act: Datum, Von, Bis, Name und ein optionaler Zusatz.
+
+**Datum und Uhrzeit lassen sich tippen.** Die eingebauten Felder von Windows,
+Linux und macOS verhalten sich dabei unterschiedlich – mal nimmt man Eingaben
+an, mal geht nur die Auswahl auf. Deshalb steht überall ein normales Textfeld,
+und der kleine Knopf daneben öffnet weiterhin Kalender bzw. Uhr.
+
+Beim Tippen ist das Feld großzügig; geschrieben wird immer sauber:
+
+| Getippt | Wird zu |
+|---|---|
+| `3.10.26`, `03.10.2026`, `3/10/2026`, `031026`, `2026-10-03` | 03.10.2026 |
+| `9`, `900`, `9:00`, `9.00` | 09:00 |
+| `2130`, `21:30`, `21.30` | 21:30 |
+| `7:5` | 07:05 |
+
+Ausgewertet wird beim Verlassen des Feldes oder mit **Enter** – während des
+Tippens springt nichts um. Steht etwas Unbrauchbares drin, färbt sich das Feld
+rot und der bisherige Wert bleibt stehen; **Esc** stellt ihn wieder her.
+
+Das gilt überall gleich: Timetable, Zeitfenster der Clips, geplante Durchsagen
+und Ruhezeit. Der gerade laufende
 Act ist in der Tabelle farbig hinterlegt, vergangene sind ausgegraut.
 
 - **Foto**: Klick auf *+ Foto* wählt ein Bild, Klick auf die Miniatur tauscht es,

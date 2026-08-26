@@ -94,6 +94,7 @@ Zusammenfassung des Laufs.
 | `pi/kiosk.sh` | startet die Vollbildanzeige, wartet vorher auf den Webdienst |
 | `src/api-http.js` | Ersatz für die Electron-Brücke im Browserbetrieb |
 | `src/qr.js` | QR-Erzeugung, mitgeliefert statt nachgeladen |
+| `src/eingabefelder.js` | macht Datums- und Uhrzeitfelder betippbar |
 | `lib/zeitstatus.js` | fragt das System, ob die Uhr aus dem Netz kommt |
 | `lib/dateiname.js` | entschärft Dateinamen, von beiden Wegen genutzt |
 | `lib/hochladen.js` | nimmt Dateien entgegen, prüft Format und Platz |
