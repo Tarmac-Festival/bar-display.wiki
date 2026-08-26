@@ -176,7 +176,7 @@ am Rechner geht der Systembrowser auf, am Handy ein neuer Tab.
 
 ### Übergänge
 
-Einstellbar unter *Anzeige → Stil & Übergänge*:
+Unter *Anzeige → Übergänge* steht **eine Liste zum Anhaken** — zehn Varianten:
 
 | Übergang | Beschreibung |
 |---|---|
@@ -184,7 +184,10 @@ Einstellbar unter *Anzeige → Stil & Übergänge*:
 | Harter Schnitt | Ohne Überblendung |
 | Kurz auf Schwarz | Das Bild geht kurz auf Schwarz, wie im Kino zwischen zwei Szenen |
 | Heranziehen | Das neue Bild kommt leicht vergrößert herein und setzt sich |
+| Zurückweichen | Das alte Bild wird kleiner und gibt das neue frei |
 | Schub zur Seite | Das neue Bild schiebt das alte seitlich hinaus |
+| Schub nach oben | Dasselbe nach oben |
+| Kreisblende | Das neue Bild öffnet sich als wachsender Kreis |
 | Blob-Wisch | Eine organische Form fährt mit dem Logo durchs Bild |
 | Logo-Blende | Eine Fläche mit dem Logo zieht auf und wieder weg |
 
@@ -194,19 +197,22 @@ Ohne hinterlegtes Logo erscheint bei beiden Logo-Varianten der Bar-Name.
 |---|---|
 | ![Logo-Blende](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/uebergang-logo.png) | ![Blob-Wisch](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/uebergang-wisch.png) |
 
-#### Abwechselnd
+#### Einer oder mehrere
 
-Immer dieselbe Blende wird über einen Abend hinweg eintönig. Steht die Auswahl
-auf **Abwechselnd**, erscheint darunter eine Liste mit Häkchen — welche
-mitmachen sollen, entscheidet ihr.
+**Einer angehakt**: der kommt immer. **Mehrere angehakt**: sie wechseln sich ab.
+Mehr gibt es nicht einzustellen — es gibt kein zusätzliches Klappmenü, in dem
+man erst „abwechselnd" finden müsste.
 
-Gewürfelt wird dabei nicht einfach: die angehakten Übergänge kommen gemischt in
-einen Beutel und werden daraus gezogen. Ist der Beutel leer, wird neu gemischt.
-Das heißt:
+Darunter steht, in welcher **Reihenfolge**:
 
-- jeder Übergang kommt **gleich oft** dran, nicht zufällig mal häufiger,
-- **nie zweimal hintereinander derselbe** — auch nicht beim Übergang von einem
-  Beutel zum nächsten.
+| | |
+|---|---|
+| **Zufällig gemischt** (Standard) | Lebendiger. Die angehakten kommen gemischt in einen Beutel und werden daraus gezogen; ist er leer, wird neu gemischt. |
+| **Der Reihe nach** | Genau die Reihenfolge der Liste, immer wieder. Vorhersagbar — praktisch beim Einrichten. |
+
+Beim Mischen gilt: jeder Übergang kommt **gleich oft** dran, nicht zufällig mal
+häufiger, und **nie zweimal hintereinander derselbe** — auch nicht beim Übergang
+von einem Beutel zum nächsten.
 
 Mindestens ein Häkchen muss stehen bleiben; sonst gäbe es keinen Wechsel mehr.
 
