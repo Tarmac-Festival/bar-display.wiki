@@ -55,13 +55,12 @@ Zwei Möglichkeiten, für jede Durchsage einzeln einstellbar:
 
 ![Laufschrift über einem Clip](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-lauftext.png)
 
-Die Laufschrift läuft ohne Sprung: der Text steht zweimal hintereinander in der
-Spur, und wenn die zweite Fassung dort ankommt, wo die erste anfing, beginnt
-sie wieder von vorn. Das Tempo gibt es in **langsam**, **normal** und
-**schnell** – gerechnet in Bildschirmbreiten pro Sekunde, damit dieselbe
-Einstellung auf einem großen Fernseher und auf einem kleinen Bildschirm gleich
-schnell wirkt. Ein längerer Text braucht entsprechend länger, statt schneller
-durchzuhuschen.
+Die Laufschrift beginnt rechts außerhalb des Bildes, zieht über die volle
+Breite durch und verschwindet links wieder – danach fängt sie von vorn an. Das
+Tempo gibt es in **langsam**, **normal** und **schnell** – gerechnet in
+Bildschirmbreiten pro Sekunde, damit dieselbe Einstellung auf einem großen
+Fernseher und auf einem kleinen Bildschirm gleich schnell wirkt. Ein längerer
+Text braucht entsprechend länger, statt schneller durchzuhuschen.
 
 Ein Countdown läuft dabei ganz normal mit.
 

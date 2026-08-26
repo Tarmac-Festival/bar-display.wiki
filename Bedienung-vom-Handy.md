@@ -6,7 +6,9 @@ alle Texte vom Handy ändern, ohne an den Bar-Rechner zu gehen. Änderungen
 erscheinen **sofort** auf der Anzeige.
 
 Die Adresse steht unter *System → Bedienung vom Handy*, mit QR-Code zum
-Abscannen:
+Abscannen. Hat der Rechner mehrere Netzwerkverbindungen, werden **VPN-Zugänge
+und virtuelle Anschlüsse** (WSL, VirtualBox, Hyper-V) herausgefiltert – deren
+Adressen sehen brauchbar aus, führen vom Handy aus aber ins Leere:
 
 ![Bedienung vom Handy im Reiter System](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-system.png)
 
@@ -30,4 +32,7 @@ die Adresse des Rechners heraussuchen muss:
 > Löschen verlangen sie.
 
 Auf der Bedienseite selbst sind die Schalter dafür ausgeblendet: wer den Dienst
-von dort abschaltet, sägt den Ast ab, auf dem er sitzt.
+von dort abschaltet, sägt den Ast ab, auf dem er sitzt. Ebenso der Autostart –
+den stellt man am Gerät ein, nicht aus der Ferne. **Der Bildschirm lässt sich
+dagegen auch vom Handy wählen**, samt *Bildschirme nummerieren*; am Raspberry Pi
+gibt es nichts zu wählen, dort verschwindet die Karte.

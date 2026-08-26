@@ -90,6 +90,11 @@ Das gilt überall gleich: Timetable, Zeitfenster der Clips, geplante Durchsagen
 und Ruhezeit. Der gerade laufende
 Act ist in der Tabelle farbig hinterlegt, vergangene sind ausgegraut.
 
+- **Wie oft und wie lange**: nach wie vielen Beiträgen der Timetable erscheint,
+  wie lange er stehen bleibt und wie viele kommende Acts er zeigt. `0` schaltet
+  ihn ganz ab. **Bilder zählen als Beitrag mit** – bei zwei Bildern und „nach je
+  3 Beiträgen" kommt der Timetable also etwa jede dritte Standzeit, nicht jede.
+  Der Zähler läuft über die Runden hinweg weiter.
 - **Foto**: Klick auf *+ Foto* wählt ein Bild, Klick auf die Miniatur tauscht es,
   das rote × entfernt es.
 - **Ausschnitt**: der kleine Knopf unten rechts auf der Miniatur öffnet die
@@ -143,10 +148,6 @@ sonst passt.
 
 ![Einstellungen Anzeige](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-anzeige.png)
 
-- **Info-Slides in der Schleife**: nach wie vielen Beiträgen Timetable und Preise
-  erscheinen und wie lange sie stehen bleiben. `0` schaltet den jeweiligen Slide ab.
-  Der Zähler läuft über die Runden hinweg weiter – „nach je 5 Beiträgen" greift also
-  auch, wenn gerade nur 3 Clips aktiv sind.
 - **Logo**: Zwei Logos sind mitgeliefert und mit einem Klick wählbar – das
   **L300-Zeichen** und der **TARMAC-Schriftzug**. Beim Wechsel stellt sich die
   Höhe passend mit ein: der Schriftzug ist mit 7,8:1 sehr breit und braucht eine
