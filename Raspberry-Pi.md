@@ -54,6 +54,11 @@ Systemdialogs die Dateiauswahl des Telefons.
 
 ![Hochladen vom Handy](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/handy-hochladen.png)
 
+Statt eine Datei zu suchen, könnt ihr das Foto auch **direkt aufnehmen** — das
+Telefon bietet die Kamera in derselben Auswahl an. Bis das Bild fertig ist,
+vergehen ein paar Sekunden; solange steht unten *Bild wird übernommen …*. Danach
+ist es sofort verwendbar, samt Vorschau und Ausschnitt.
+
 Ein Balken am unteren Rand zeigt den Fortschritt; über WLAN dauert ein Video seine
 Zeit. **Fotos werden vor dem Hochladen im Browser verkleinert** — aus einem
 6-MB-Handyfoto werden rund 260 KB. Act-Fotos landen auf der Anzeige ohnehin
