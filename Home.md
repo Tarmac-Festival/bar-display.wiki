@@ -51,6 +51,9 @@ Ausführlich: [[Installieren]] · [[Bedienung]]
 - **Countdown im Balken** — mit `{zeit}` im Text läuft eine Uhr mit, die
   sekundengenau auf das Ende des Fensters herunterzählt: „Letzte Runde – die Bar
   schließt in 11:30"
+- **Laufschrift** — der Text zieht von rechts nach links durch wie bei einem
+  Nachrichtensender, in drei Geschwindigkeiten. Damit passt auch ein längerer
+  Satz auf den Balken.
 - **Ruhezeit** — außerhalb der Öffnungszeiten bleibt der Bildschirm schwarz und
   die Schleife steht still. Schont das Gerät und spart Strom.
 - **QR-Code** auf dem Timetable, der auf eure Festivalseite zeigt – abschaltbar,

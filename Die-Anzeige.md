@@ -44,6 +44,27 @@ und verschwindet von allein; niemand muss daran denken.
 
 ![Durchsage mit Countdown über einem laufenden Clip](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-durchsage.png)
 
+#### Darstellung
+
+Zwei Möglichkeiten, für jede Durchsage einzeln einstellbar:
+
+| Darstellung | Wann |
+|---|---|
+| **steht fest** | Kurze Ansagen. Der Text steht ruhig da und ist im Vorbeigehen zu erfassen |
+| **läuft von rechts nach links** | Längere Texte. Zieht durch wie bei einem Nachrichtensender |
+
+![Laufschrift über einem Clip](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-lauftext.png)
+
+Die Laufschrift läuft ohne Sprung: der Text steht zweimal hintereinander in der
+Spur, und wenn die zweite Fassung dort ankommt, wo die erste anfing, beginnt
+sie wieder von vorn. Das Tempo gibt es in **langsam**, **normal** und
+**schnell** – gerechnet in Bildschirmbreiten pro Sekunde, damit dieselbe
+Einstellung auf einem großen Fernseher und auf einem kleinen Bildschirm gleich
+schnell wirkt. Ein längerer Text braucht entsprechend länger, statt schneller
+durchzuhuschen.
+
+Ein Countdown läuft dabei ganz normal mit.
+
 #### Countdown
 
 Steht `{zeit}` im Text, läuft an dieser Stelle eine Uhr mit, die sekundengenau auf

@@ -28,7 +28,7 @@ Darunter liegen die **geplanten Durchsagen**.
 
 ![Geplante Durchsagen](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/einstellungen-durchsage-plan.png)
 
-Pro Eintrag: Text, Wochentage, Von–Bis und zwei Haken.
+Pro Eintrag: Text, Wochentage, Von–Bis, Darstellung und zwei Haken.
 
 - **aktiv** schaltet einen Eintrag vorübergehend ab, ohne ihn zu löschen.
 - **{zeit} einfügen** setzt den Platzhalter dort ein, wo der Cursor gerade steht.
