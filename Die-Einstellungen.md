@@ -118,6 +118,8 @@ Act ist in der Tabelle farbig hinterlegt, vergangene sind ausgegraut.
   ihn ganz ab. **Bilder zählen als Beitrag mit.** Gibt es weniger Beiträge als
   die eingestellte Zahl, kommt der Timetable am Ende jeder Runde — siehe
   [Wie oft die Info-Slides kommen](#wie-oft-die-info-slides-kommen).
+- **+ Act hinzufügen** setzt die Startzeit automatisch auf das Ende des vorigen
+  Acts — über Mitternacht hinweg springt dabei auch das Datum mit.
 - **Foto**: Klick auf *+ Foto* wählt ein Bild, Klick auf die Miniatur tauscht es,
   das rote × entfernt es.
 - **Ausschnitt**: der kleine Knopf unten rechts auf der Miniatur öffnet die
@@ -228,8 +230,9 @@ sonst passt.
 
   Die Höhe ist in Prozent der Bildschirmhöhe angegeben. Sehr breite Logos werden
   zusätzlich in der Breite gedeckelt, damit sie die Kopfzeile nicht sprengen.
-- **Beschriftung**: Bar-Name, Untertitel und die Titel beider Info-Slides. Lässt man den
-  Bar-Namen leer, steht dort nur das Logo.
+- **Beschriftung**: der **Floor- oder Bar-Name** oben links, eine zweite Zeile
+  darunter (Betreiber, Ort oder Motto) und die Überschriften der Info-Seiten.
+  Lässt man den Namen leer, steht dort nur das Logo.
 - **Übergänge**: die Liste zum Anhaken, die Reihenfolge und die beiden Dauern —
   siehe [[Übergänge|Die-Anzeige]].
 - **Farben, Form & Schrift**: Fläche hinter dem Seitentitel (Blob, Balken oder

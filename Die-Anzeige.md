@@ -159,9 +159,16 @@ Tabellenzeile, aus der man sie erst heraussuchen müsste.
 
 ![Laufende Lichtphase](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-lichteffekte-jetzt.png)
 
-Optional läuft eine **eigene Seite fürs ganze Wochenende** in der Schleife mit,
-nach Tagen sortiert. Sie ist ab Werk aus; einschalten über *Zeigen nach je…
-Beiträgen* im selben Reiter. Vergangenes fällt von selbst heraus.
+Optional läuft eine **eigene Seite fürs ganze Wochenende** in der Schleife mit.
+Sie ist ab Werk aus; einschalten über *Zeigen nach je… Beiträgen* im selben
+Reiter. Vergangenes fällt von selbst heraus.
+
+Sortiert wird **nach Nächten, nicht nach Kalendertagen** — genau wie in den
+Ablaufplänen der Lichtcrew. Alles vor 6 Uhr zählt noch zum Vorabend: eine Phase
+um 03:00 steht unter der Freitagnacht, nicht unter Samstag. Sonst würde eine
+Nacht auf zwei Spalten zerrissen. Die laufende Nacht heißt **HEUTE NACHT**, die
+folgenden **NACHT AUF SAMSTAG** und so weiter, mit dem Datumspaar klein
+darunter.
 
 ![Übersicht der Lichteffekte](https://raw.githubusercontent.com/Tarmac-Festival/bar-display/main/docs/screenshots/anzeige-lichteffekte.png)
 
